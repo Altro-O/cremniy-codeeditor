@@ -1,11 +1,12 @@
 # cremniy-codeeditor
 
-Standalone code editor module extracted from `cremniy`.
+Автономный модуль текстового редактора кода
 
-It includes:
-- `CustomCodeEditor` with buffer-backed rendering
-- line cache, line index and UTF-8 decoding helpers
-- bundled `QCodeEditor` syntax/style support and resources
+Включает в себя:
+
+CustomCodeEditor с рендерингом, основанным на буфере;
+кэш строк, индекс строк и вспомогательные средства для декодирования UTF-8;
+встроенная поддержка синтаксиса/стиля QCodeEditor и ресурсы.
 
 ## Build
 
@@ -14,11 +15,10 @@ cmake -S . -B build
 cmake --build build
 ```
 
-## Integration
+Интеграция
+Репозиторий можно добавить обратно в cremniy или в другой проект на Qt следующими способами:
 
-The repository can be added back into `cremniy` or another Qt project as:
-- a git submodule
-- a git subtree
-- a regular source dependency via `add_subdirectory`
-
-Then link against `cremniy-codeeditor`.
+как подмодуль git (git submodule);
+как поддерево git (git subtree);
+как обычную зависимость от источника с помощью команды add_subdirectory.
+Затем выполните связывание с cremniy-codeeditor.
